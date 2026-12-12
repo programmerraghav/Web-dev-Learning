@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <link rel="stylesheet" href="src/output.css">
+    <style>
+        .first, .flex{
+            color: white;
+        }
+        .image, .container{
+            border-radius: 5px;
+        }
+        .second{
+            font-size: small;
+            color: #aaa;
+        }
+        .one{
+            align-items: center;
+        }
+    </style>
+</head>
+<body class="bg-zinc-900">
+    <div class="container flex m-2 gap-1 hover:bg-zinc-700 p-1">
+        <div class="flex one"><span>1</span></div>
+        <div>
+            <img src="image.png" alt="thumbnail" class="image">
+        </div>
+        <div class="text flex flex-col top-0">
+            <div class="first">Installing VS Code & How Websites Work | Sigma Web Development Course - Tutorial #1</div>
+            <div class="second flex flex-row gap-1">
+                <div class="channel">Code WIth Harry</div>
+                <div class="between">•</div>
+                <div class="views">5M views</div>
+                <div class="between">•</div>
+                <div class="time">1 year ago</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

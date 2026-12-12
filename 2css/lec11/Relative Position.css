@@ -1,0 +1,29 @@
+*{
+    margin: 1px;
+    padding: 0;
+}
+.box{
+    position: relative;
+    height: 23px;
+    width: 80vw;
+    border: 2px solid black;
+}
+.box1{
+    z-index: 1;
+    top: 20px;
+    color: red;
+    background-color: aqua;
+}
+.box2{
+    z-index: 0;
+    color: yellow;
+    background-color: blue;
+}
+.box3{
+    color: yellow;
+    background-color: blueviolet;
+}
+.box4{
+    color: yellow;
+    background-color: brown;
+}

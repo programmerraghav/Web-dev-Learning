@@ -1,0 +1,15 @@
+ul{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 3vw;
+    border-bottom: 0.2vh solid rgb(255, 255, 255);
+    justify-content: center;
+}
+
+li{
+    margin: 0;
+    padding: 0;
+    margin-bottom: 0.6vh;
+    list-style-type: none;
+}

@@ -1,0 +1,19 @@
+* {
+    margin: 2px;
+    padding: 0;
+}
+
+.box {
+    border: 2px solid black;
+    background-color: aquamarine;
+    display: inline-block;
+    margin: 34px;
+    padding: 45px;
+    width: 222px;
+}
+
+.box1 {
+    /* display: none; :- It disapper the element without leaving any space. */
+    visibility: hidden;
+    /* It dsappears the element additionally leaving a space. */
+}

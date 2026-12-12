@@ -1,0 +1,8 @@
+nav ul li{
+    /* list-style: devanagari;*/
+    /*list-style-type: "👀"; */
+    list-style: none;
+    background-color: yellow;
+    list-style-position: inside;
+    /* list-style-image: url(https://imgs.search.brave.com/0Rs_2lrPpyIKSPxJiixmkY7AioqJoGUKr2o0mTWz6kI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGVw/aGFuaWVyb3NlLm9u/bGluZS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8wOC9lbmNo/YW50bWVudHMuanBn/P3c9Nzkx); */
+}

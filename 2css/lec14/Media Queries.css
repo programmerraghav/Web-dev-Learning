@@ -1,0 +1,21 @@
+body {
+    background-color: red;
+}
+
+@media only screen and (orientation: landscape) {
+    .box {
+        color: rgb(139, 6, 6);
+    }
+}
+@media only screen and (max-width: 455px) {
+    body {
+        background-color: blue;
+    }
+}
+.box{
+    width: 344px;
+    height: 35px;
+    background-color: aqua;
+    margin: 3px;
+    padding: 3px;
+}

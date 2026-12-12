@@ -1,0 +1,16 @@
+.container{
+    height: 100vh;
+    width: 100vw;
+    border: 2px solid black;
+    /* background-color: aquamarine; */
+    background-image: url(Iron-Man-hd-Wallpaper.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+/* img{
+    width: 688px;
+    height: 666px;
+    object-fit: cover;
+    /* object-position: top right;
+    object-position: 10px 20px;
+} */

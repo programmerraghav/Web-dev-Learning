@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family:cursive;
+}
+
+body {
+    background-color: rgba(248, 242, 242, 0.937);
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    column-gap: 10vw;
+    background-color: white;
+}
+
+ul li {
+    font-size: large;
+    color: rgb(248, 114, 114);
+    display: block;
+}
+
+.element {
+
+    display: flex;
+    justify-content: center;
+    gap: 10vw;
+}
+
+.firstpara,
+.secondpara {
+    background-color: rgb(119, 212, 255);
+    margin: 4vw;
+    padding: 4vw;
+    border-radius: 3vh;
+}
+
+.anchor {
+    display: flex;
+    justify-content: center;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+span{
+    margin:10px;
+    padding: 1vh;
+    background-color: brown;
+    border-radius: 2vw;
+}
+footer {
+    background-color: rgb(226, 95, 43);
+    color: beige;
+    text-align: center;
+}

@@ -1,0 +1,24 @@
+.container{
+    border: solid 2px rgb(20, 22, 158);
+    display: grid;
+    grid-template-areas: "nav nav nav" "side article article" "footer footer footer";
+}
+.item{
+    border: solid 2px red;
+    height: 55px;
+}
+.item-1{
+    grid-area: nav;
+}
+.item-2{
+    grid-area: side;
+}
+.item-3{
+    grid-area: article;
+}
+.item-4{
+    grid-area: footer;
+}
+.item-5{
+    grid-area: nav;
+}

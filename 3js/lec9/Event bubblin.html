@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .child{
+            margin: 34px;
+            padding: 34px;
+            background-color: beige;
+        }
+        .childcontainer{
+            margin: 14px;
+            padding: 14px;
+            background-color: lightblue;
+        }
+        .container{
+            margin: 14px;
+            padding: 14px;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="childcontainer">
+            <div class="child">
+                I am a child
+            </div>
+        </div>
+    </div>
+    <script>
+        document.querySelector('.child').addEventListener('click', function (e) {
+            alert("Child was clicked");
+            e.stopPropagation(); // This will stop the event from bubbling up to the parent elements
+        });
+        document.querySelector('.childcontainer').addEventListener('click', function (e) {
+            alert("Child Container was clicked");
+            e.stopPropagation();
+        });
+        document.querySelector('.container').addEventListener('click', function (e) {
+            alert("Container was clicked");
+            e.stopPropogation();
+        });
+        function getRandom(){
+            let val1 = Math.ceil(0 + Math.random() * 255);
+            let val2 = Math.ceil(0 + Math.random() * 255);
+            let val3 = Math.ceil(0 + Math.random() * 255);
+            return `rgb(${val1},${val2},${val3})`;
+        }
+        let a = setInterval(function (){
+            document.querySelector(".childcontainer").style.backgroundColor = getRandom();
+            console.log(a);
+        }, 200);
+        let b = setTimeout(function (){
+            document.querySelector(".child").style.backgroundColor = getRandom();
+            console.log(a);
+        }, 3000);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+body {
+    background-color: gray;
+}
+
+.parent {
+    margin: 22px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    width: 240px;
+}
+
+.img {
+    position: relative;
+    height: 130px;
+    border-radius: 10px;
+    display: block;
+    margin: 4px;
+}
+
+.tags {
+    position: relative;
+    border: 0.25px solid black;
+    top: 5px;
+    border-radius: 13px;
+    display: inline;
+    padding: 3px;
+}
+
+.extra {
+    background-color: rgb(184, 222, 236);
+    color: rgb(0, 111, 237);
+    display: block;
+    width: 80px;
+    margin-left: 66px;
+    padding: 13px;
+    border-radius: 25px;
+}

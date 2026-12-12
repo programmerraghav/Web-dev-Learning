@@ -1,0 +1,22 @@
+/* Inline Style > ID Selector > Class or Attribute or Pseudo Selector > Element Selector > Universal Selector */
+/* element on which we apply css last color will be applied on that element.Through the css. */
+h1 {
+    color: aqua;
+}
+
+.yellow {
+    color: yellow;
+}
+
+.cred {
+    color: red;
+}
+
+.cpurple {
+    color: purple;
+}
+
+/* Attribute Selector */
+[data-x=a] {
+    color: blueviolet;
+}

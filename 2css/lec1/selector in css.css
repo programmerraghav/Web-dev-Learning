@@ -1,0 +1,52 @@
+ /* class selector */
+ .red {
+    background-color: red;
+}
+
+/* id selector */
+#green {
+    color: greenyellow;
+}
+
+/* child selector */
+div>p {
+    background-color: blue;
+    color: aliceblue;
+}
+
+/* descendent selector */
+div p {
+    color: brown;
+}
+
+/* for first child of any element */
+p:first-child {
+    background-color: aqua;
+}
+
+/* Universel selector */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* pseudo selector */
+/* for visited link */
+a:visited {
+    color: peru
+}
+
+/* for text color */
+a:link {
+    color: blueviolet;
+}
+
+/* for selected lnk */
+a:active {
+    background-color: black;
+}
+
+/* for hovering a link */
+a:hover {
+    background-color: aqua;
+}

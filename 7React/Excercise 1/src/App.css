@@ -1,0 +1,10 @@
+#root {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}

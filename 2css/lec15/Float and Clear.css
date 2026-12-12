@@ -1,0 +1,13 @@
+img{
+    float: right;
+}
+.class{
+    border: solid 2px black;
+    display: flow-root;
+}
+.class:nth-child(3){
+    clear: both;
+}
+.card{
+    border: solid 2px rgba(20, 90, 2, 0.973)
+}

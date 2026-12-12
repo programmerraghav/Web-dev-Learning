@@ -1,0 +1,25 @@
+.container{
+    border: solid 2px black;
+    display: flex;
+    height: 80vh;
+    /* justify-content: center; */
+    /* there is no need of justify-items in flexbox */
+    align-items: center;
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    align-content: center;
+    flex-flow: row wrap;
+    /* gap: 34px; */
+    /* row-gap: 40px;
+    column-gap: 10px; */
+    gap: 40px 10px;
+}
+.list{
+    width: 32px;
+    height: 32px;
+    border: solid 2px black;
+    background-color: aqua;
+}
+.shrink{
+    flex-shrink: 2;
+}

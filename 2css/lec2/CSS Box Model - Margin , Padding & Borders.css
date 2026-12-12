@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    background-color: yellow;
+}
+.box1{
+    color: red;
+    padding: 10px;
+    margin: 25px;
+    border: 2px solid;
+    height: 200px;
+    box-sizing: border-box;
+    width: 200px;
+}
+.box2{
+    color: yellowgreen;
+    margin: 25px;
+    padding: 5px;
+    border: 2px solid;
+}

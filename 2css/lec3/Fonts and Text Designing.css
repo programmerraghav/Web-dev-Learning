@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+
+p {
+    font-family: "Edu NSW ACT Hand Cursive", sans-serif;
+    font-style: oblique;
+    font-weight: 800;
+    text-decoration:underline;
+    font-size: 30px;
+    letter-spacing: 5px;
+    text-decoration-color: rgb(40, 25, 202);
+    text-transform:lowercase;
+    text-decoration-style:dashed;
+    text-decoration-thickness: 3px;
+}
+
+.lorem {
+    border: solid 2px red;
+    width: 100px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

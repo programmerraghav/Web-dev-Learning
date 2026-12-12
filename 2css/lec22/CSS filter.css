@@ -1,0 +1,13 @@
+#img1{
+    filter: brightness(120%) contrast(1.5);
+}
+
+#img2{
+    filter:invert(10%);
+    position: absolute;
+    z-index: -1;
+}
+
+#img3{
+    filter: opacity(50%);
+}

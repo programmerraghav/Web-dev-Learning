@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.box {
+    margin: 3px;
+    padding: 3px;
+    height: 50vh;
+    width: 80vw;
+    border: 2px solid black;
+}
+
+.box1 {
+    position: sticky;
+    top: 0px;
+    margin: 0px;
+    padding: 0;
+    height: 50px;
+    color: red;
+    background-color: aqua;
+}
+
+.box2 {
+    color: yellow;
+    background-color: blue;
+}
+
+.box3 {
+    color: yellow;
+    background-color: blueviolet;
+}
+
+.box4 {
+    color: yellow;
+    background-color: brown;
+}
+
+.parent {
+    margin: 30px;
+    padding: 10vh;
+    box-sizing: border-box;
+    border: 2px solid black;
+}

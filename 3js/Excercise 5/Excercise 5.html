@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .card{
+            display:flex;
+            border: 1px solid black;
+            width: fit-content;
+            justify-content: center;
+            align-content: center;
+            border-radius: 20px;
+            padding: 2px;
+            margin: 5px;
+        }
+        .image {
+            position: relative;
+            padding: 2px;
+        }
+        img{
+            width: 200px;
+            border-radius: 20px;
+        }
+        .capsule{
+            position: absolute;
+            z-index: 10;
+            bottom: 9px;
+            right:9px;
+            background-color: rgb(37, 37, 37);
+            color: white;
+            border-radius: 4px;
+            padding: 2px;
+            font-size:medium;
+        }
+        .text{
+            padding: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="image">
+                <img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCKktmHuXV_macV6MoUwhKxwzXJ7w" alt="">
+                <div class="capsule">31:22</div>
+            </div>
+            <div class="text">
+                <h1>Introduction to Backend | Sigma Web Development</h1>
+                <p>CodeWithHarry . 727K veiws . 2 months ago</p>
+            </div>
+        </div>
+    </div>
+    <button>Add Card</button>
+    <script src="Excercise 5.js"></script>
+</body>
+</html>

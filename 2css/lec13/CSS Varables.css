@@ -1,0 +1,43 @@
+:root {
+    /* This is how we can write variables in css */
+    --color: blue;
+    --seccolor: rgb(171, 171, 224);
+    --defpad: 23px;
+    --defop: 0.5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.nav {
+    /* This is how we can use css variables */
+    background-color: var(--color);
+}
+
+ul {
+    display: flex;
+}
+
+ul li {
+    color: var(--seccolor);
+    list-style: none;
+    padding: var(--defpad);
+    opacity:var(--defop);
+}
+
+ul li:first-child {
+    --color: rgb(255, 0, 0);
+    /* This will be the color of this element bcz we defned it as local variable */
+
+    background-color: var(--color, blue);
+    /* If --color is unspecified or there is no color spercified for this variable then the blue color wil be applied*/
+
+    border: 4px solid var(--seccolor);
+    
+}
+
+.container {
+    background-color: var(--seccolor);
+}

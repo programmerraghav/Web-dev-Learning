@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* p,span,.boxes :nth-child(even){
+    background-color: red;
+    color: aqua;
+    padding-top: 5px;
+} */
+.boxes :nth-last-child(even){
+    background-color: red;
+    color: aqua;
+    padding-top: 5px;
+}
+.boxes::before {
+    background-color: brown;
+    content: "Raghav is cool";
+}
+span{
+    background-color: aquamarine;
+}
+.boxes::after{
+    background-color: brown;
+    content: "Raghav is cool";
+}
+::selection{
+    background-color: black;
+    color: aqua;
+}
+.box::first-letter{
+    font-size: 24px;
+    color: black;
+
+}
+input::placeholder{
+    font-weight:bold ;
+    font-size: larger;
+    color: black;
+}

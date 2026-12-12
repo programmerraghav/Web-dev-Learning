@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <!-- to change the postion of one element with respect to other use this -->
+        <!-- <link rel="stylesheet" href="Relative Position.css"> -->
+        <!-- to change the postion of one element with respect to an element which is already postioned use this -->
+        <!-- <link rel="stylesheet" href="Absolute Position.css"> -->
+        <!-- to fix the position of the element at a perticular place on the screen use this -->
+        <!-- <link rel="stylesheet" href="Fixed Position.css">-->
+        <!-- When we have to stick an element on the top at the time of over scrolling that element of the page we use this -->
+        <!-- <link rel="stylesheet" href="Sticky Position.css"> -->
+        <!-- for some other positining properties use this -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            margin: 3px;
+            padding: 3px;
+            height: 20vh;
+            width: 80vw;
+            border: 2px solid black;
+        }
+
+        .box1 {
+            color: red;
+            background-color: aqua;
+        }
+
+        .box2 {
+            position: sticky;
+            left: 2px;
+            top: 2px;
+            color: yellow;
+            background-color: blue;
+        }
+
+        .box3 {
+            color: yellow;
+            background-color: blueviolet;
+        }
+
+        .box4 {
+            color: yellow;
+            background-color: brown;
+        }
+
+        .parent {
+            margin: 30px;
+            padding: 10vh;
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* transform, filter and prespective csn also make an element appeared to be positioned */
+            /* transform: translate(0); */
+            /* filter: invert(0); */
+            perspective: 0em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+    </div>
+</body>
+
+</html>

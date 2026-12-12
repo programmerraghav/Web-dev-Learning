@@ -1,0 +1,10 @@
+.box{
+    width: 30vw;
+    height: 30vh;
+    border: 2px solid black;
+    overflow: auto hidden;
+    /* overflow-x: hidden;
+    overflow-y: auto; */
+    /* white-space: nowrap;
+    text-overflow: ellipsis; */
+}

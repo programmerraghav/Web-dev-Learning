@@ -1,0 +1,51 @@
+html {
+    /* root property of website */
+    font-size: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.box {
+    border: 2px solid black;
+    width: 80vw;
+    background-color: aquamarine;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.container {
+    height: 20vh;
+    background-color: aquamarine;
+    border: 2px solid black;
+    box-sizing: border-box;
+    width: 80vw;
+    margin: 23px auto;
+    font-size: 14px;
+}
+
+.containerp {
+    /* 1em = normal or mentioned size of font or any property */
+    background-color: aquamarine;
+    box-sizing: border-box;
+    margin: 23px auto;
+    font-size: 1.5em;
+    /* 100vmin = total height or width of that device in which the website is being seen it maybe height if we are seeing in laptop or pc */
+    width: 80vmin;
+    /* 100vman = total height or width of that device in which the website is being seen it maybe width if we are seeing in laptop or pc */
+    height: 80vmax;
+    border: 2px solid black;
+}
+
+.containerd {
+    /* 1 rem = normal root or mentined root size of font or any prperty */
+    box-sizing: border-box;background-color: aquamarine;
+    border: 2px solid black;
+    margin:23px auto;
+    font-size: 1.7rem;
+    box-sizing: border-box;
+    width: 80vmin;
+    min-height: 60vmax;
+}
